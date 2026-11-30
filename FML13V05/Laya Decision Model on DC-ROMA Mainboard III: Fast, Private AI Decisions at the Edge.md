@@ -78,7 +78,8 @@ Before Gomoku, we validated this setup by having Laya play Snake: 1,200 consecut
 
 Laya can't "calculate" moves on its own; it only answers multiple-choice questions. So we turned Gomoku into a series of multiple-choice questions: a rule-based program sets the questions, and Laya picks the answers.
 
-![](images/image1.png)
+<img width="1280" height="397" alt="image1" src="https://github.com/user-attachments/assets/ce09abea-54af-47a6-87ef-bba7c822584e" />
+
 
 Each move takes five steps:
 
@@ -90,7 +91,8 @@ Each move takes five steps:
 
 Players on the same local network can play from a browser on any computer or phone. For every move, the page shows the candidates Laya considered and their probabilities on the board, and a pop-up announces the win or loss. Players can choose to play Black or White and switch between Normal and Hard difficulty.
 
-![](images/image2.png)
+<img width="1280" height="769" alt="image2" src="https://github.com/user-attachments/assets/03388841-207f-4a21-8aed-211e7420565c" />
+
 
 ## Benchmark
 

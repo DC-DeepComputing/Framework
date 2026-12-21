@@ -1,4 +1,4 @@
-# DC-ROMA RISC-V Mainboard III Benchmark -32G （EN）
+# DC-ROMA RISC-V Mainboard III Benchmark -32G 
 
 The DC-ROMA RISC-V Mainboard III is DeepComputing's third-generation RISC-V mainboard for the Framework Laptop 13. It is the first laptop mainboard built on the SpacemiT K3, an RVA23-compliant SoC.
 

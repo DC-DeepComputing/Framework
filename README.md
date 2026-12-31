@@ -54,9 +54,14 @@ Some Technical Documents: Click filenames to navigate to their locations.
   
 - [Use the Titanflasher tool to flash the SSD image onto the DC-ROMA RISC-V Mainboard III](https://github.com/DC-DeepComputing/Framework/blob/main/FML13V05/Use%20the%20Titanflasher%20tool%20to%20flash%20the%20SSD%20image%20onto%20the%20DC-ROMA%20RISC-V%20Mainboard%20III.pdf)
 
+### Before the first system update (Ubuntu image)
+The image runs DeepComputing's `6.18.3-fml13v05` kernel. A normal `apt full-upgrade` also installs Ubuntu's generic 7.0 kernel, which is built without SpacemiT support (`CONFIG_ARCH_SPACEMIT` is not set). Automatic updates are enabled in the image, so hold the generic kernel packages before the board goes online:
 
+```
+sudo apt-mark hold linux-generic linux-image-generic linux-headers-generic
+```
 
-
+`apt-mark showhold` lists the held packages. To undo it, run the same command with `unhold`.
 
 ## [FML13V03 ](https://github.com/DC-DeepComputing/Framework/tree/main/FML13V03)
 
